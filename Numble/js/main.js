@@ -4,6 +4,7 @@ import { Result_Viewer } from "./game/ResultViewer.js";
 import { CombinationsRegistry } from "./combinations/CombinationsRegistry.js";
 import { AllCombinationsListDisplay } from "./ui/AllCombinationsListDisplay.js";
 import { ClearDisplay } from "./ui/ClearDisplay.js";
+import { OverlayContainerDisplay } from "./ui/buttons/OverlayContainerDisplay.js";
 
 const game = new Game();
 
@@ -12,6 +13,8 @@ const resultViewer = new Result_Viewer();
 const clearDisplay = new ClearDisplay();
 const numberDisplay = new NumberDisplay();
 const allCombinationsListDisplay = new AllCombinationsListDisplay(CombinationsRegistry);
+
+const overlayContainerDisplay = new OverlayContainerDisplay();
 
 document.getElementById("rollNumbers").onclick = async () => {
     document.getElementById("rollNumbers").disabled = true;
@@ -35,6 +38,26 @@ document.getElementById("viewAllCombinations").onclick = () => {
     }
 };
 
+document.getElementById("help").onclick = () => {
+    overlayContainerDisplay.show("Help");
+}
+
+document.getElementById("about").onclick = () => {
+    overlayContainerDisplay.show("About");
+}
+
+document.getElementById("settings").onclick = () => {
+    overlayContainerDisplay.show("Settings");
+}
+
+document.getElementById("leaderboard").onclick = () => {
+    overlayContainerDisplay.show("Leaderboard");
+}
+
+document.getElementById("signIn").onclick = () => {
+    overlayContainerDisplay.show("Sign In");
+}
+    
 
 
 ////////////////////////////////////////////////////////////////////////////////////////////////

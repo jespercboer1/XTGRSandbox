@@ -1,3 +1,7 @@
+14/10/2026
+- Made overlay container
+- made header buttons display overlay container with fitting title per button
+
 13/10/2026
 - updated styles (color pallet + header design)
 
